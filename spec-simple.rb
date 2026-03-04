@@ -9,16 +9,16 @@ class SpecSimple < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/letsur-dev/spec-mix/releases/download/v0.1.0/spec-simple_darwin_amd64.tar.gz"
-      sha256 "f035871a9b9d62e22ae93f9abb95cdda30fbead50f6cd259bdbfae964855d61e"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_darwin_amd64.tar.gz"
+      sha256 "f208f6d076c594ed1238ed6ad507ed7f857571db3d225d92c1ba21b8d93e463b"
 
       define_method(:install) do
         bin.install "spec-simple"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/letsur-dev/spec-mix/releases/download/v0.1.0/spec-simple_darwin_arm64.tar.gz"
-      sha256 "c86553563bf8672ba42a7388691752e335c3a972f89bae3a07d3b62b1a4e08c6"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_darwin_arm64.tar.gz"
+      sha256 "1110deb635a281f4f234f5dc93b682a9791f0807ba0cee62c72d3352ead2c6bb"
 
       define_method(:install) do
         bin.install "spec-simple"
@@ -28,15 +28,15 @@ class SpecSimple < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/letsur-dev/spec-mix/releases/download/v0.1.0/spec-simple_linux_amd64.tar.gz"
-      sha256 "93f79dadd62dd67f617d467db462b2a4669758d1089d2533038246e0f55d8bfd"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_linux_amd64.tar.gz"
+      sha256 "21bb4002616be6b1b33cf82edac4ba9f501ed059e1df9454fbd97b755b0d4142"
       define_method(:install) do
         bin.install "spec-simple"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/letsur-dev/spec-mix/releases/download/v0.1.0/spec-simple_linux_arm64.tar.gz"
-      sha256 "2a37e6f3badefa562a44a1ef4175b339d2c20a3a2e52679f8a12f843345a4b1e"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_linux_arm64.tar.gz"
+      sha256 "9c576696322b92e11a49ede5bc48fbde98581717206491234c51510b70f8c06e"
       define_method(:install) do
         bin.install "spec-simple"
       end
