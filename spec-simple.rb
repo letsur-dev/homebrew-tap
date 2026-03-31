@@ -5,20 +5,20 @@
 class SpecSimple < Formula
   desc "Simplified SDD toolkit for Claude Code"
   homepage "https://github.com/letsur-dev/spec-mix"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_darwin_amd64.tar.gz"
-      sha256 "f208f6d076c594ed1238ed6ad507ed7f857571db3d225d92c1ba21b8d93e463b"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.2.0/spec-simple_darwin_amd64.tar.gz"
+      sha256 "9f0ae3621da1eaca5f1000b438dcf312afa90f53157b8a6c5932d5a5939c114d"
 
       define_method(:install) do
         bin.install "spec-simple"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_darwin_arm64.tar.gz"
-      sha256 "1110deb635a281f4f234f5dc93b682a9791f0807ba0cee62c72d3352ead2c6bb"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.2.0/spec-simple_darwin_arm64.tar.gz"
+      sha256 "deda00919bb8a19f1f756769d6fd8b9d66bd34d16f1d91134cc70273079ec3af"
 
       define_method(:install) do
         bin.install "spec-simple"
@@ -28,15 +28,15 @@ class SpecSimple < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_linux_amd64.tar.gz"
-      sha256 "21bb4002616be6b1b33cf82edac4ba9f501ed059e1df9454fbd97b755b0d4142"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.2.0/spec-simple_linux_amd64.tar.gz"
+      sha256 "a9590f1218b587ecd322975a3810394ccbb78ce23fb65f3cf30d7b133523a369"
       define_method(:install) do
         bin.install "spec-simple"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.1.0/spec-simple_linux_arm64.tar.gz"
-      sha256 "9c576696322b92e11a49ede5bc48fbde98581717206491234c51510b70f8c06e"
+      url "https://github.com/letsur-dev/homebrew-tap/releases/download/v0.2.0/spec-simple_linux_arm64.tar.gz"
+      sha256 "1529dae1a175072126d9e75f2885fcfee51543b6b386c41f140b0cb2f7d00af8"
       define_method(:install) do
         bin.install "spec-simple"
       end
